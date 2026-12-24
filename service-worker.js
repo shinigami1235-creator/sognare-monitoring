@@ -1,5 +1,5 @@
 // Keeps Sognare Monitoring working offline. Bump CACHE_VERSION on every change.
-const CACHE_VERSION = "monitoring-v1";
+const CACHE_VERSION = "monitoring-v2";
 const FILES = [
   "./", "./index.html", "./style.css", "./manifest.json",
   "./js/logic.js", "./js/store.js", "./js/sync.js", "./js/pad.js", "./js/ui.js", "./js/fill.js", "./js/review.js", "./js/history.js", "./js/settings.js", "./js/app.js",
