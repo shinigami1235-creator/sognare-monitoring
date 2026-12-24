@@ -25,4 +25,4 @@ A signed sheet can be changed until the supervisor signs it.
 
 ## Sync
 
-Run `supabase/monitoring.sql` in the Sognare Supabase project, then set `SYNC_ON` to true in `js/sync.js`. Each device registers in **Settings** and is approved in the Log Book's Sync box on the supervisor's phone. Press **Make supervisor** there for the phone that signs to acknowledge.
+The tables are in `supabase/monitoring.sql`, run in the Sognare Supabase project. Each device registers in **Settings** and is approved in the Log Book's Sync box on the supervisor's phone. Press **Make supervisor** there for the phone that signs to acknowledge.

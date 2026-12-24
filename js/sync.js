@@ -2,8 +2,8 @@
 // Sends signed sheets and saved signatures to the Sognare Supabase project and brings back what the other devices sent.
 // Uses the Log Book's device approval and roles (lb_devices), with a sign-in of its own: sharing the Log Book's would sign one of the two out.
 
-// Turn on after supabase/monitoring.sql has been run in the Sognare project.
-const SYNC_ON = false;
+// On since Dec 24 2026. A device that is not registered in Settings keeps its sheets to itself.
+const SYNC_ON = true;
 
 const SB_URL = "https://ihtktxfeuxivwaupeadd.supabase.co";
 const SB_KEY = "sb_publishable_wlRKANLLN-mJ6di3ooDAIg_rTzd92y1"; // publishable key: the database rules do the guarding
